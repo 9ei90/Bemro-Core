@@ -1,7 +1,9 @@
 # BEMRO Core
 
 Turn a long video into short vertical clips with Arabic or English subtitles. It runs on your own computer and needs no API key.
+## Why I made this
 
+I make short videos and wanted a free tool that handles Arabic subtitles properly.
 [العربية](#العربية)
 
 ## Install
