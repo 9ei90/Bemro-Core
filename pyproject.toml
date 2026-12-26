@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bemro-core"
+version = "0.1.0"
+description = "Turn long videos into short clips with Arabic or English subtitles, on your own computer."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Mohamad Hamido" }]
+dependencies = ["faster-whisper>=1.0"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[project.scripts]
+bemro-core = "bemro_core.cli:main"
+
+[tool.setuptools]
+packages = ["bemro_core"]
